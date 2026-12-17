@@ -25,7 +25,7 @@ Tenho 21 anos, resido no Rio Grande do Sul e atuo como **Estagiário de T.I.** n
 
 Busco evoluir constantemente como desenvolvedor, unindo a experiência prática do mercado com a formação acadêmica, para construir uma base sólida que me permita atuar em diferentes áreas da tecnologia e gerar impacto positivo por meio da programação.
 
-- 💼 Estagiário de T.I. na Irmãos Jouglard
+- 💼 Auxiliar de T.I. na Irmãos Jouglard
 - 🎓 Cursando Tecnologia em Sistemas para Internet no IFSul 3/6
 - 🌱 Aprofundando meus conhecimentos em desenvolvimento web e lógica de programação
 
