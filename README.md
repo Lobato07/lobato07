@@ -21,7 +21,7 @@
 
 ## 🧑‍💻 Sobre mim
 
-Tenho 21 anos, resido no Rio Grande do Sul e atuo como **Estagiário de T.I.** na **Irmãos Jouglard**. Paralelamente, sou estudante de **Tecnologia em Sistemas para Internet** no **IFSul**.
+Tenho 21 anos, resido no Rio Grande do Sul e atuo como **Auxiliar de T.I.** na **Irmãos Jouglard**. Paralelamente, sou estudante de **Tecnologia em Sistemas para Internet** no **IFSul**.
 
 Busco evoluir constantemente como desenvolvedor, unindo a experiência prática do mercado com a formação acadêmica, para construir uma base sólida que me permita atuar em diferentes áreas da tecnologia e gerar impacto positivo por meio da programação.
 
